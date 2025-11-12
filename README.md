@@ -1,8 +1,8 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/466460/175575400-44ab6ed5-acb4-4a8c-b2ab-8b757675e900.png" height="200px"></p>
-<h1 align="center" border="1px solid black">pyalarmdotcomajax</h1>
-<h3 align="center">Asynchronous, Event-Driven Python Library for Accessing Alarm.com Services</h3>
-<p align="center">This is an unofficial project that is not affiliated with Alarm.com.</p>
-<p align="center"><em>Forked from Daren Lord's pyalarmdotcom.</em></p>
+<h1 align="center" border="1px solid black">pytelussecurityajax</h1>
+<h3 align="center">Asynchronous, Event-Driven Python Library for Accessing Telus Security Services</h3>
+<p align="center">This is an unofficial project that is not affiliated with Telus or Alarm.com.</p>
+<p align="center"><em>Forked from pyalarmdotcomajax to support Telus Security authentication.</em></p>
 <br />
 <p align="center">
   <a href="https://github.com/uvjustin"><img src="https://img.shields.io/badge/Creator-Justin%20Wong%20(%40uvjustin)-blue" /></a>

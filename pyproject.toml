@@ -19,9 +19,9 @@ classifiers = [
   "Topic :: Home Automation",
   "Topic :: Software Development :: Libraries :: Python Modules",
 ]
-description = "Event Driven Python Interface for Alarm.com"
+description = "Event Driven Python Interface for Telus Security (Alarm.com Backend)"
 dynamic = ["dependencies", "optional-dependencies", "version"]
-keywords = ["Alarm.com", "Home Assistant", "Security System"]
+keywords = ["Telus Security", "Alarm.com", "Home Assistant", "Security System"]
 license = "MIT"
 license-files = ["LICENSE"]
 maintainers = [
@@ -35,7 +35,7 @@ requires-python = ">=3.13"
   adc = "pyalarmdotcomajax.adc.adc:app"
 
   [project.urls]
-  Repository = "https://github.com/pyalarmdotcom/pyalarmdotcomajax"
+  Repository = "https://github.com/not-lob/pytelussecurityajax"
 
 [tool.codespell]
 count             = ""

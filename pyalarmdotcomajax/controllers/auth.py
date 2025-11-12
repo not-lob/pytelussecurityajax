@@ -109,9 +109,9 @@ class AuthenticationController:
 
     @property
     def dealer(self) -> str | None:
-        """The name of the Alarm.com provider."""
+        """The name of the security provider."""
 
-        return self._dealers.items[0].attributes.name or "Alarm.com"
+        return self._dealers.items[0].attributes.name or "Telus Security"
 
     @property
     def user_email(self) -> str | None:
@@ -169,7 +169,7 @@ class AuthenticationController:
 
     async def login(self) -> None:
         """
-        Log in to Alarm.com.
+        Log in to Telus Security.
 
         Raises:
             AuthenticationFailed: If login fails.
@@ -178,7 +178,7 @@ class AuthenticationController:
             OtpRequired: If two-factor authentication is required.
 
         """
-        log.info("Logging in to Alarm.com")
+        log.info("Logging in to Telus Security")
 
         if "" in [self._username, self._password]:
             raise AuthenticationFailed("Username and password are required.")
@@ -197,7 +197,7 @@ class AuthenticationController:
 
         await self._login_submit_credentials(login_info)
 
-        log.info("Logged in to Alarm.com.")
+        log.info("Logged in to Telus Security.")
 
         #
         # Step 3: Determine whether OTP is required

@@ -596,7 +596,7 @@ class AlarmBridge:
         **kwargs: Any,
     ) -> AsyncIterator[aiohttp.ClientResponse]:
         """
-        Make a request to the Alarm.com API.
+        Make a request to the Telus Security API.
 
         Returns a generator with aiohttp ClientResponse.
         """
@@ -617,7 +617,7 @@ class AlarmBridge:
         async with self._websession.request(method, url, **kwargs) as resp:
             # Update anti-forgery cookie.
 
-            # AFG cookie is not always used. This seems to depend on the specific Alarm.com vendor, so a missing
+            # AFG cookie is not always used. This seems to depend on the specific security provider, so a missing
             # AFG key should not cause a failure.
             # Ref: https://smarthome-security.telus.com/web/system/assets/addon-tree-output/@adc/ajax/services/adc-ajax.js
             # When used, AFG is not always present in the response. Prior value should carry over until a new value

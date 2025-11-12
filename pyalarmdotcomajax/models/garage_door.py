@@ -13,7 +13,7 @@ from pyalarmdotcomajax.models.base import (
 class GarageDoorState(Enum):
     """Enum of gate states."""
 
-    # https://www.alarm.com/web/system/assets/customer-ember/enums/GarageDoorStatus.js
+    # https://smarthome-security.telus.com/web/system/assets/customer-ember/enums/GarageDoorStatus.js
 
     UNKNOWN = 0
     OPEN = 1

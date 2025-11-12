@@ -28,7 +28,7 @@ class PartitionState(Enum):
 class ExtendedArmingOptionItems(Enum):
     """Partition arming options."""
 
-    # https://www.alarm.com/web/system/assets/customer-site/enums/ArmingOption.js
+    # https://smarthome-security.telus.com/web/system/assets/customer-site/enums/ArmingOption.js
 
     BYPASS_SENSORS = 0
     NO_ENTRY_DELAY = 1

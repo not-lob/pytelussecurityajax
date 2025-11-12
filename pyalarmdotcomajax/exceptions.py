@@ -20,7 +20,7 @@ class AlarmdotcomException(Exception):
 
 
 class DeviceException(AlarmdotcomException):
-    """Base Alarm.com device exception."""
+    """Base device exception."""
 
 
 class UnknownDevice(DeviceException):
@@ -85,13 +85,13 @@ class OtpRequired(AuthenticationException):
 
 
 class MustConfigureMfa(AuthenticationException):
-    """Raised during login if the user gets the Alarm.com nag screen to setup 2 factor authentication."""
+    """Raised during login if the user gets the nag screen to setup 2 factor authentication."""
 
     def __init__(self) -> None:
         """Initialize the exception."""
         super().__init__(
-            "Alarm.com requires that two-factor authentication be set up on your account. Please log in to"
-            " Alarm.com and set up two-factor authentication."
+            "Telus Security requires that two-factor authentication be set up on your account. Please log in to"
+            " your Telus Security account and set up two-factor authentication."
         )
 
 
@@ -105,7 +105,7 @@ class NotAuthorized(AuthenticationException):
 
 
 class MiscException(AlarmdotcomException):
-    """Base Alarm.com misc exception."""
+    """Base misc exception."""
 
 
 class SessionExpired(MiscException):
